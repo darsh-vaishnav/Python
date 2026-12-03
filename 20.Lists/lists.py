@@ -259,3 +259,73 @@ print(marks[i],end=" ")
 
 # print("Original list:", numbers)
 # print("Reversed list:", reversed_numbers)
+
+#10.
+numbers = [10, 20, 30, 40, 50]
+
+reversed_list = numbers[::-1]
+
+print("Original List:", numbers)
+print("Reversed List:", reversed_list)
+
+#11.
+numbers = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+
+print(numbers[1][1])
+
+#12.
+numbers = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+
+for i in range(3):
+    for j in range(3):
+        print(numbers[i][j], end=" ")
+    print()
+
+#13.
+matrix = [
+    [1, 2],
+    [3, 4]
+]
+
+total = 0
+
+for i in range(2):
+    for j in range(2):
+        total = total + matrix[i][j]
+
+print("Sum:", total)
+
+#14.
+matrix1 = [
+    [1, 2],
+    [3, 4]
+]
+
+matrix2 = [
+    [5, 6],
+    [7, 8]
+]
+
+result = []
+
+for i in range(2):
+    row = []
+
+    for j in range(2):
+        value = matrix1[i][j] + matrix2[i][j]
+        row.append(value)
+
+    result.append(row)
+
+for i in range(2):
+    for j in range(2):
+        print(result[i][j], end=" ")
+    print()
